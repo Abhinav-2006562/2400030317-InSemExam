@@ -1,0 +1,20 @@
+
+h2 {
+  background-color: aqua;
+  text-align: center;
+}
+  table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 6px;
+}
+
+
+.app-container {
+  margin: 20px;
+  font-family: Arial, sans-serif;
+}
